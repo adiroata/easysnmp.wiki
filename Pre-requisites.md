@@ -1,8 +1,8 @@
-install net-snmp
-sudo apt-get install libsnmp-dev snmp-mibs-downloader
+install net-snmp<br>
+**sudo apt-get install libsnmp-dev snmp-mibs-downloader**
 
-install gcc, python
-sudo apt-get install gcc python-dev python-pip
+install gcc, python<br>
+**sudo apt-get install gcc python-dev python-pip**
 
-install EasySNMP
-pip install easysnmp
+install EasySNMP<br>
+**pip install easysnmp**
